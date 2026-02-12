@@ -1,0 +1,3 @@
+mysql_config.conf
+backups/*
+.DS_Store
